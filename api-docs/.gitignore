@@ -1,0 +1,14 @@
+# JetBrains IDEs
+.idea/
+
+# Compiled binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/goapi-gen
+
+# Go workspace
+go.work
+go.work.sum
