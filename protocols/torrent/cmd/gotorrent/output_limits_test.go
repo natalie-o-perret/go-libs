@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/natalie-o-perret/go-protocols/torrent/bencode"
+	"github.com/natalie-o-perret/go-libs/protocols/torrent/bencode"
 )
 
 func TestRunDownloadManyFiles(t *testing.T) {

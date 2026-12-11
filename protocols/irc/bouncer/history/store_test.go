@@ -4,8 +4,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/natalie-o-perret/go-protocols/irc/bouncer/history"
-	"github.com/natalie-o-perret/go-protocols/irc/irc"
+	"github.com/natalie-o-perret/go-libs/protocols/irc/bouncer/history"
+	"github.com/natalie-o-perret/go-libs/protocols/irc/irc"
 )
 
 func makeMsg(text string) *irc.Message {

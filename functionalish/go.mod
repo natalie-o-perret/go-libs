@@ -1,4 +1,4 @@
-module github.com/natalie-o-perret/go-functionalish
+module github.com/natalie-o-perret/go-libs/functionalish
 
 go 1.27
 

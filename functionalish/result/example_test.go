@@ -3,7 +3,7 @@ package result_test
 import (
 	"fmt"
 
-	"github.com/natalie-o-perret/go-functionalish/result"
+	"github.com/natalie-o-perret/go-libs/functionalish/result"
 )
 
 func ExampleTry() {

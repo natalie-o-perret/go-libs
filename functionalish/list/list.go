@@ -24,7 +24,7 @@ import (
 	"iter"
 	"slices"
 
-	"github.com/natalie-o-perret/go-functionalish/option"
+	"github.com/natalie-o-perret/go-libs/functionalish/option"
 )
 
 // List is an immutable list backed by a private slice.

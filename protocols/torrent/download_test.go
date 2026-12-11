@@ -15,12 +15,12 @@ import (
 	"testing"
 	"time"
 
-	gotorrent "github.com/natalie-o-perret/go-protocols/torrent"
-	"github.com/natalie-o-perret/go-protocols/torrent/bencode"
-	"github.com/natalie-o-perret/go-protocols/torrent/bitfield"
-	"github.com/natalie-o-perret/go-protocols/torrent/metainfo"
-	"github.com/natalie-o-perret/go-protocols/torrent/peer"
-	"github.com/natalie-o-perret/go-protocols/torrent/piece"
+	gotorrent "github.com/natalie-o-perret/go-libs/protocols/torrent"
+	"github.com/natalie-o-perret/go-libs/protocols/torrent/bencode"
+	"github.com/natalie-o-perret/go-libs/protocols/torrent/bitfield"
+	"github.com/natalie-o-perret/go-libs/protocols/torrent/metainfo"
+	"github.com/natalie-o-perret/go-libs/protocols/torrent/peer"
+	"github.com/natalie-o-perret/go-libs/protocols/torrent/piece"
 )
 
 type bufferAt []byte

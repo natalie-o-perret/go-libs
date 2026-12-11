@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/natalie-o-perret/go-functionalish/option"
-	"github.com/natalie-o-perret/go-functionalish/result"
-	"github.com/natalie-o-perret/go-functionalish/seq"
+	"github.com/natalie-o-perret/go-libs/functionalish/option"
+	"github.com/natalie-o-perret/go-libs/functionalish/result"
+	"github.com/natalie-o-perret/go-libs/functionalish/seq"
 )
 
 func assertSlice[T comparable](t *testing.T, got, want []T) {

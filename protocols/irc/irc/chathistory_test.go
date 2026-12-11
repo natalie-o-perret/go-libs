@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/natalie-o-perret/go-protocols/irc/irc"
+	"github.com/natalie-o-perret/go-libs/protocols/irc/irc"
 )
 
 func TestSelectChatHistory(t *testing.T) {

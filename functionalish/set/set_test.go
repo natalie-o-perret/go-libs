@@ -5,8 +5,8 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/natalie-o-perret/go-functionalish/option"
-	"github.com/natalie-o-perret/go-functionalish/set"
+	"github.com/natalie-o-perret/go-libs/functionalish/option"
+	"github.com/natalie-o-perret/go-libs/functionalish/set"
 )
 
 // containsAll asserts that s contains exactly the given values (order-independent).

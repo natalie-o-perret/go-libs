@@ -6,8 +6,8 @@ import (
 	"net"
 	"testing"
 
-	"github.com/natalie-o-perret/go-protocols/torrent/metainfo"
-	"github.com/natalie-o-perret/go-protocols/torrent/peer"
+	"github.com/natalie-o-perret/go-libs/protocols/torrent/metainfo"
+	"github.com/natalie-o-perret/go-libs/protocols/torrent/peer"
 )
 
 func TestHandshake(t *testing.T) {

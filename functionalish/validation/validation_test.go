@@ -6,9 +6,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/natalie-o-perret/go-functionalish/option"
-	"github.com/natalie-o-perret/go-functionalish/result"
-	"github.com/natalie-o-perret/go-functionalish/validation"
+	"github.com/natalie-o-perret/go-libs/functionalish/option"
+	"github.com/natalie-o-perret/go-libs/functionalish/result"
+	"github.com/natalie-o-perret/go-libs/functionalish/validation"
 )
 
 // -- helpers ------------------------------------------------------------------

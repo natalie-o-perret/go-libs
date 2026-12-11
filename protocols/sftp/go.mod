@@ -1,4 +1,4 @@
-module github.com/natalie-o-perret/go-protocols/sftp
+module github.com/natalie-o-perret/go-libs/protocols/sftp
 
 go 1.26.0
 

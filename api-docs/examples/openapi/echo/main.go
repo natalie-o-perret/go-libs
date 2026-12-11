@@ -18,8 +18,8 @@ import (
 
 	"github.com/labstack/echo/v5"
 	"github.com/labstack/echo/v5/middleware"
-	"github.com/natalie-o-perret/go-api-docs/openapi"
-	"github.com/natalie-o-perret/go-api-docs/ui/scalar"
+	"github.com/natalie-o-perret/go-libs/api-docs/openapi"
+	"github.com/natalie-o-perret/go-libs/api-docs/ui/scalar"
 )
 
 type Task struct {

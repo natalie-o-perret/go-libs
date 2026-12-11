@@ -18,7 +18,7 @@ import (
 	"html/template"
 	"net/http"
 
-	"github.com/natalie-o-perret/go-api-docs/ui/swagger/assets"
+	"github.com/natalie-o-perret/go-libs/api-docs/ui/swagger/assets"
 )
 
 // Handler serves the Swagger UI page.

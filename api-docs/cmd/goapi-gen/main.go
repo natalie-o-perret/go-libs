@@ -2,7 +2,7 @@
 // spec without running any code at all.
 //
 // It recognises every route-registration call from
-// github.com/natalie-o-perret/go-api-docs/openapi (GET, GETWithInput, POST, PUT,
+// github.com/natalie-o-perret/go-libs/api-docs/openapi (GET, GETWithInput, POST, PUT,
 // PATCH, DELETE, Handle) and the router constructor (New) and extracts:
 //   - the HTTP method and path
 //   - In / Out type parameters → full JSON Schema (struct tags included)
@@ -39,11 +39,11 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/natalie-o-perret/go-api-docs/openapi"
+	"github.com/natalie-o-perret/go-libs/api-docs/openapi"
 	"golang.org/x/tools/go/packages"
 )
 
-const openapiPkgPath = "github.com/natalie-o-perret/go-api-docs/openapi"
+const openapiPkgPath = "github.com/natalie-o-perret/go-libs/api-docs/openapi"
 
 func main() {
 	out := flag.String("out", "openapi.json", `output file path; use "-" for stdout`)
@@ -912,4 +912,4 @@ func applyTagConstraints(s *openapi.Schema, tag reflect.StructTag) {
 	}
 }
 
-// (spec types are imported from github.com/natalie-o-perret/go-api-docs/openapi)
+// (spec types are imported from github.com/natalie-o-perret/go-libs/api-docs/openapi)

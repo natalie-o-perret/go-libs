@@ -6,7 +6,7 @@ package result
 import (
 	"fmt"
 
-	"github.com/natalie-o-perret/go-functionalish/option"
+	"github.com/natalie-o-perret/go-libs/functionalish/option"
 )
 
 // Result holds either a successful value of type T or an error of type E.

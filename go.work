@@ -1,0 +1,19 @@
+go 1.27
+
+use (
+	./api-docs
+	./api-docs/examples/openapi/chi
+	./api-docs/examples/openapi/echo
+	./api-docs/examples/openapi/fiber
+	./api-docs/examples/openapi/gin
+	./api-docs/examples/openapi/gorilla
+	./api-docs/examples/openapi/httprouter
+	./api-docs/examples/openapi/stdhttp
+	./data
+	./functionalish
+	./protocols/ftp
+	./protocols/irc
+	./protocols/sftp
+	./protocols/torrent
+	./sql
+)

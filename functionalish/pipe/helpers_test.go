@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/natalie-o-perret/go-functionalish/pipe"
+	"github.com/natalie-o-perret/go-libs/functionalish/pipe"
 )
 
 func shouldPanic(t *testing.T, f func()) {

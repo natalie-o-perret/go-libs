@@ -2,11 +2,11 @@ module example/openapi/fiber
 
 go 1.26.6
 
-replace github.com/natalie-o-perret/go-api-docs => ../../..
+replace github.com/natalie-o-perret/go-libs/api-docs => ../../..
 
 require (
 	github.com/gofiber/fiber/v2 v2.52.16
-	github.com/natalie-o-perret/go-api-docs v0.0.0-00010101000000-000000000000
+	github.com/natalie-o-perret/go-libs/api-docs v0.0.0-00010101000000-000000000000
 )
 
 require (

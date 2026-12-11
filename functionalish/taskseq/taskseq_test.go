@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/natalie-o-perret/go-functionalish/taskseq"
+	"github.com/natalie-o-perret/go-libs/functionalish/taskseq"
 )
 
 func TestPipelineIsLazyAndOrdered(t *testing.T) {

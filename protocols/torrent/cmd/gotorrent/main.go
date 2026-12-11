@@ -24,8 +24,8 @@ import (
 	"strings"
 	"syscall"
 
-	gotorrent "github.com/natalie-o-perret/go-protocols/torrent"
-	"github.com/natalie-o-perret/go-protocols/torrent/metainfo"
+	gotorrent "github.com/natalie-o-perret/go-libs/protocols/torrent"
+	"github.com/natalie-o-perret/go-libs/protocols/torrent/metainfo"
 )
 
 func main() {

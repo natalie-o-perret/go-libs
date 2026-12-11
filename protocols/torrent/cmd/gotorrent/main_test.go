@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/natalie-o-perret/go-protocols/torrent/bencode"
-	"github.com/natalie-o-perret/go-protocols/torrent/metainfo"
+	"github.com/natalie-o-perret/go-libs/protocols/torrent/bencode"
+	"github.com/natalie-o-perret/go-libs/protocols/torrent/metainfo"
 )
 
 func TestJoinPath(t *testing.T) {

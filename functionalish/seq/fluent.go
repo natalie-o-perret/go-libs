@@ -3,7 +3,7 @@ package seq
 import (
 	"cmp"
 
-	"github.com/natalie-o-perret/go-functionalish/option"
+	"github.com/natalie-o-perret/go-libs/functionalish/option"
 )
 
 // Then threads a Seq[T] through a type-changing function.

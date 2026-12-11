@@ -10,7 +10,7 @@ import (
 	"log"
 	"net/http"
 
-	scalar "github.com/natalie-o-perret/go-api-docs/ui/scalar"
+	scalar "github.com/natalie-o-perret/go-libs/api-docs/ui/scalar"
 )
 
 // ── spec (inlined) ──────────────────────────────────────────────────────────

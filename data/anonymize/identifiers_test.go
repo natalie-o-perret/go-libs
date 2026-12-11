@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	data "github.com/natalie-o-perret/go-data"
+	data "github.com/natalie-o-perret/go-libs/data"
 )
 
 func TestIdentifiersKeepsReferencesConsistent(t *testing.T) {

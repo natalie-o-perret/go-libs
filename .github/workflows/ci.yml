@@ -6,6 +6,8 @@ name: ci
     branches: [main]
   pull_request:
     branches: [main]
+  schedule:
+    - cron: "23 3 * * 1" # codeql, every Monday 03:23 UTC
 
 permissions:
   actions: read
@@ -20,7 +22,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        module: [ftp, irc, sftp, torrent]
+        module: [functionalish, data, sql, api-docs, protocols/ftp, protocols/irc, protocols/sftp, protocols/torrent]
     uses: natalie-o-perret/.github/.github/workflows/reusable-lint-files-go.yml@main
     with:
       go-version-file: ${{ matrix.module }}/go.mod
@@ -33,25 +35,20 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - module: ftp
-            go-versions: '["1.24","1.26","stable"]'
-            coverage: 0
-          - module: irc
-            go-versions: '["1.26","stable"]'
-            coverage: 35
-          - module: sftp
-            go-versions: '["1.26","stable"]'
-            coverage: 0
-          - module: torrent
-            go-versions: '["1.26","stable"]'
-            coverage: 80
+          - {module: functionalish, id: functionalish, go-versions: '["1.27","stable"]', coverage: 80}
+          - {module: data, id: data, go-versions: '["1.25","1.26","stable"]', coverage: 80}
+          - {module: sql, id: sql, go-versions: '["1.27","stable"]', coverage: 0}
+          - {module: protocols/ftp, id: protocols-ftp, go-versions: '["1.24","1.26","stable"]', coverage: 0}
+          - {module: protocols/irc, id: protocols-irc, go-versions: '["1.26","stable"]', coverage: 35}
+          - {module: protocols/sftp, id: protocols-sftp, go-versions: '["1.26","stable"]', coverage: 0}
+          - {module: protocols/torrent, id: protocols-torrent, go-versions: '["1.26","stable"]', coverage: 80}
     uses: natalie-o-perret/.github/.github/workflows/reusable-build-test-go.yml@main
     with:
       go-versions: ${{ matrix.go-versions }}
       go-version-latest: stable
       coverage-threshold: ${{ matrix.coverage }}
       working-directory: ${{ matrix.module }}
-      coverage-artifact-name: coverage-${{ matrix.module }}
+      coverage-artifact-name: coverage-${{ matrix.id }}
       cache-dependency-path: ${{ matrix.module }}/go.sum
 
   codeql:
@@ -59,7 +56,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        module: [ftp, irc, sftp, torrent]
+        module: [functionalish, data, sql, api-docs, protocols/ftp, protocols/irc, protocols/sftp, protocols/torrent]
     uses: natalie-o-perret/.github/.github/workflows/reusable-codeql.yml@main
     with:
       language: go

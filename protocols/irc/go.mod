@@ -1,4 +1,4 @@
-module github.com/natalie-o-perret/go-protocols/irc
+module github.com/natalie-o-perret/go-libs/protocols/irc
 
 go 1.26.7
 

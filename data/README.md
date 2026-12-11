@@ -16,26 +16,26 @@ deterministic traversal of decoded Go values.
 | `data/pretty` | Deterministic tree and table rendering for decoded values |
 | `data/barcode` | Common 1D and 2D barcode encoding and decoding |
 
-Package import paths use `github.com/natalie-o-perret/go-data` as their base.
+Package import paths use `github.com/natalie-o-perret/go-libs/data` as their base.
 
 ## Installation
 
 Install the shared traversal package:
 
 ```sh
-go get github.com/natalie-o-perret/go-data
-go get github.com/natalie-o-perret/go-data/anonymize
+go get github.com/natalie-o-perret/go-libs/data
+go get github.com/natalie-o-perret/go-libs/data/anonymize
 ```
 
 Or install the format package you need:
 
 ```sh
-go get github.com/natalie-o-perret/go-data/json
-go get github.com/natalie-o-perret/go-data/yaml
-go get github.com/natalie-o-perret/go-data/toml
-go get github.com/natalie-o-perret/go-data/xml
-go get github.com/natalie-o-perret/go-data/pretty
-go get github.com/natalie-o-perret/go-data/barcode
+go get github.com/natalie-o-perret/go-libs/data/json
+go get github.com/natalie-o-perret/go-libs/data/yaml
+go get github.com/natalie-o-perret/go-libs/data/toml
+go get github.com/natalie-o-perret/go-libs/data/xml
+go get github.com/natalie-o-perret/go-libs/data/pretty
+go get github.com/natalie-o-perret/go-libs/data/barcode
 ```
 
 All packages live in one Go module. The module lists dependencies needed across

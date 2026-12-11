@@ -27,10 +27,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/natalie-o-perret/go-protocols/irc/bouncer/history"
-	goclient "github.com/natalie-o-perret/go-protocols/irc/client"
-	"github.com/natalie-o-perret/go-protocols/irc/client/sasl"
-	"github.com/natalie-o-perret/go-protocols/irc/irc"
+	"github.com/natalie-o-perret/go-libs/protocols/irc/bouncer/history"
+	goclient "github.com/natalie-o-perret/go-libs/protocols/irc/client"
+	"github.com/natalie-o-perret/go-libs/protocols/irc/client/sasl"
+	"github.com/natalie-o-perret/go-libs/protocols/irc/irc"
 )
 
 // ---------------------------------------------------------------------------

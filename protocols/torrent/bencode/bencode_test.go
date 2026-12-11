@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/natalie-o-perret/go-protocols/torrent/bencode"
+	"github.com/natalie-o-perret/go-libs/protocols/torrent/bencode"
 )
 
 func TestDecodeInt(t *testing.T) {

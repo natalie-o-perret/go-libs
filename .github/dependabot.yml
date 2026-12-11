@@ -3,13 +3,19 @@ version: 2
 updates:
   - package-ecosystem: gomod
     directories:
-      - /ftp
-      - /irc
-      - /sftp
-      - /torrent
+      - /functionalish
+      - /data
+      - /sql
+      - /api-docs
+      - /api-docs/examples/openapi/*
+      - /protocols/*
     schedule:
       interval: weekly
+    labels:
+      - dependencies
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: weekly
+    labels:
+      - dependencies

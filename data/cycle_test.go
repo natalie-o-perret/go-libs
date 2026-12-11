@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/natalie-o-perret/go-data"
+	"github.com/natalie-o-perret/go-libs/data"
 )
 
 func TestRecursiveContainers(t *testing.T) {

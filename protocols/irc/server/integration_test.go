@@ -5,9 +5,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/natalie-o-perret/go-protocols/irc/client"
-	"github.com/natalie-o-perret/go-protocols/irc/irc"
-	"github.com/natalie-o-perret/go-protocols/irc/server"
+	"github.com/natalie-o-perret/go-libs/protocols/irc/client"
+	"github.com/natalie-o-perret/go-libs/protocols/irc/irc"
+	"github.com/natalie-o-perret/go-libs/protocols/irc/server"
 )
 
 // startTestServer starts an ircd on a random port and returns the address.

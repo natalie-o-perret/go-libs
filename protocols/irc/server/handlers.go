@@ -9,8 +9,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/natalie-o-perret/go-protocols/irc/irc"
-	"github.com/natalie-o-perret/go-protocols/irc/server/mode"
+	"github.com/natalie-o-perret/go-libs/protocols/irc/irc"
+	"github.com/natalie-o-perret/go-libs/protocols/irc/server/mode"
 )
 
 func (srv *Server) dispatchCommand(s *Session, msg *irc.Message) {
@@ -1725,7 +1725,7 @@ func (srv *Server) handleAdmin(s *Session, _ *irc.Message) {
 
 func (srv *Server) handleInfo(s *Session, _ *irc.Message) {
 	s.SendNumeric(irc.RPL_INFO, "go-irc — a Go IRC server")
-	s.SendNumeric(irc.RPL_INFO, "https://github.com/natalie-o-perret/go-protocols/irc")
+	s.SendNumeric(irc.RPL_INFO, "https://github.com/natalie-o-perret/go-libs/tree/main/protocols/irc")
 	s.SendNumeric(irc.RPL_ENDOFINFO, "End of /INFO list")
 }
 

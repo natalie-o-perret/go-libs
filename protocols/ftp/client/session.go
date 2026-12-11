@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/natalie-o-perret/go-protocols/ftp/ftp"
+	"github.com/natalie-o-perret/go-libs/protocols/ftp/ftp"
 )
 
 // Login authenticates with USER/PASS. If the server accepts a

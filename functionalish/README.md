@@ -1,7 +1,7 @@
 # go-functionalish
 
-[![CI](https://github.com/natalie-o-perret/go-functionalish/actions/workflows/ci.yml/badge.svg)](https://github.com/natalie-o-perret/go-functionalish/actions/workflows/ci.yml)
-[![Go Reference](https://pkg.go.dev/badge/github.com/natalie-o-perret/go-functionalish.svg)](https://pkg.go.dev/github.com/natalie-o-perret/go-functionalish)
+[![CI](https://github.com/natalie-o-perret/go-libs/actions/workflows/ci.yml/badge.svg)](https://github.com/natalie-o-perret/go-libs/actions/workflows/ci.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/natalie-o-perret/go-libs/functionalish.svg)](https://pkg.go.dev/github.com/natalie-o-perret/go-libs/functionalish)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Contributing](https://img.shields.io/badge/contributing-guide-blue)](CONTRIBUTING.md)
 
@@ -37,16 +37,16 @@ fluent pipelines via Go 1.27 generic methods.
 
 ```go
 import (
-"github.com/natalie-o-perret/go-functionalish/seq"
-"github.com/natalie-o-perret/go-functionalish/taskseq"
-"github.com/natalie-o-perret/go-functionalish/pseq"
-"github.com/natalie-o-perret/go-functionalish/option"
-"github.com/natalie-o-perret/go-functionalish/result"
-"github.com/natalie-o-perret/go-functionalish/validation"
-"github.com/natalie-o-perret/go-functionalish/pipe"
-"github.com/natalie-o-perret/go-functionalish/kv"
-"github.com/natalie-o-perret/go-functionalish/set"
-"github.com/natalie-o-perret/go-functionalish/list"
+"github.com/natalie-o-perret/go-libs/functionalish/seq"
+"github.com/natalie-o-perret/go-libs/functionalish/taskseq"
+"github.com/natalie-o-perret/go-libs/functionalish/pseq"
+"github.com/natalie-o-perret/go-libs/functionalish/option"
+"github.com/natalie-o-perret/go-libs/functionalish/result"
+"github.com/natalie-o-perret/go-libs/functionalish/validation"
+"github.com/natalie-o-perret/go-libs/functionalish/pipe"
+"github.com/natalie-o-perret/go-libs/functionalish/kv"
+"github.com/natalie-o-perret/go-libs/functionalish/set"
+"github.com/natalie-o-perret/go-libs/functionalish/list"
 )
 ```
 
@@ -346,7 +346,7 @@ but operating eagerly on in-memory data. Use it when you already have a slice an
 don't need lazy evaluation.
 
 ```go
-import goslice "github.com/natalie-o-perret/go-functionalish/slice"
+import goslice "github.com/natalie-o-perret/go-libs/functionalish/slice"
 
 type User struct { Name string; Active bool; Score int }
 
@@ -394,7 +394,7 @@ operations that "modify" the set return a new `Set`; the receiver is never
 changed.
 
 ```go
-import "github.com/natalie-o-perret/go-functionalish/set"
+import "github.com/natalie-o-perret/go-libs/functionalish/set"
 
 s  := set.Of(1, 2, 3, 4, 5)
 s2 := set.Of(3, 4, 5, 6, 7)
@@ -446,7 +446,7 @@ operations return a new `List`, giving F#-style `list<'T>` semantics without
 the cache penalty of a linked list.
 
 ```go
-import "github.com/natalie-o-perret/go-functionalish/list"
+import "github.com/natalie-o-perret/go-libs/functionalish/list"
 
 l := list.Of(1, 2, 3, 4, 5)
 
@@ -507,7 +507,7 @@ for v := range l.All() { fmt.Println(v) }
 ### tuple: typed tuples
 
 ```go
-import "github.com/natalie-o-perret/go-functionalish/tuple"
+import "github.com/natalie-o-perret/go-libs/functionalish/tuple"
 
 t  := tuple.Of("alice", 30)         // T2[string, int]
 t3 := tuple.Of3("x", 1, true)       // T3[string, int, bool]

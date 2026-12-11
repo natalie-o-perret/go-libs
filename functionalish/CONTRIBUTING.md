@@ -3,8 +3,8 @@
 ## Setup
 
 ```sh
-git clone https://github.com/natalie-o-perret/go-functionalish.git
-cd go-functionalish
+git clone https://github.com/natalie-o-perret/go-libs.git
+cd go-libs/functionalish
 ```
 
 Requires Go 1.24+ and [golangci-lint](https://golangci-lint.run/welcome/install/).

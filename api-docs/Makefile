@@ -6,7 +6,7 @@ SWAGGER_VERSION ?= 5.18.2
 ## install-goapi-gen: install the static spec generator into $GOPATH/bin.
 ##   go generate ./...   will then produce openapi.json with zero runtime.
 install-goapi-gen:
-	go install github.com/natalie-o-perret/go-api-docs/cmd/goapi-gen@latest
+	go install github.com/natalie-o-perret/go-libs/api-docs/cmd/goapi-gen@latest
 	@echo "goapi-gen installed -> $$(which goapi-gen)"
 
 ## vendor-js: download a specific @scalar/api-reference standalone bundle.

@@ -18,7 +18,7 @@ package kv
 import (
 	"iter"
 
-	"github.com/natalie-o-perret/go-functionalish/seq"
+	"github.com/natalie-o-perret/go-libs/functionalish/seq"
 )
 
 // Seq2 is a lazy key-value sequence, a named type over iter.Seq2[K,V].

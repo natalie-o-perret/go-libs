@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"slices"
 
-	"github.com/natalie-o-perret/go-functionalish/taskseq"
+	"github.com/natalie-o-perret/go-libs/functionalish/taskseq"
 )
 
 func ExampleTaskSeq_MapAsync() {

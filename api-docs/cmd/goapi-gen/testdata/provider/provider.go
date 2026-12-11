@@ -3,7 +3,7 @@ package provider
 import (
 	"net/http"
 
-	"github.com/natalie-o-perret/go-api-docs/openapi"
+	"github.com/natalie-o-perret/go-libs/api-docs/openapi"
 )
 
 type Result struct {

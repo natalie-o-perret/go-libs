@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/natalie-o-perret/go-functionalish/tuple"
+	"github.com/natalie-o-perret/go-libs/functionalish/tuple"
 )
 
 func TestOf(t *testing.T) {

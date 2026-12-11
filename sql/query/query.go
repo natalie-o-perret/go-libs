@@ -25,10 +25,10 @@ import (
 	"database/sql"
 	"fmt"
 
-	"github.com/natalie-o-perret/go-functionalish/option"
-	"github.com/natalie-o-perret/go-functionalish/result"
-	"github.com/natalie-o-perret/go-functionalish/seq"
-	"github.com/natalie-o-perret/go-sql/scan"
+	"github.com/natalie-o-perret/go-libs/functionalish/option"
+	"github.com/natalie-o-perret/go-libs/functionalish/result"
+	"github.com/natalie-o-perret/go-libs/functionalish/seq"
+	"github.com/natalie-o-perret/go-libs/sql/scan"
 )
 
 // Querier is the minimal interface satisfied by both *sql.DB and [Tx].

@@ -5,8 +5,8 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/natalie-o-perret/go-functionalish/list"
-	"github.com/natalie-o-perret/go-functionalish/option"
+	"github.com/natalie-o-perret/go-libs/functionalish/list"
+	"github.com/natalie-o-perret/go-libs/functionalish/option"
 )
 
 func assertList[T comparable](t *testing.T, got list.List[T], want ...T) {

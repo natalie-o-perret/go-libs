@@ -5,7 +5,7 @@ import (
 	"database/sql"
 	"fmt"
 
-	"github.com/natalie-o-perret/go-functionalish/result"
+	"github.com/natalie-o-perret/go-libs/functionalish/result"
 )
 
 // txer is the minimal interface that *sql.Tx satisfies, used internally.

@@ -2,7 +2,7 @@
 // It eliminates nil pointer errors by making the presence or absence of a value explicit.
 package option
 
-import "github.com/natalie-o-perret/go-functionalish/tuple"
+import "github.com/natalie-o-perret/go-libs/functionalish/tuple"
 
 // Option represents a value that may or may not be present.
 // Use Some to wrap a value, None to represent absence.

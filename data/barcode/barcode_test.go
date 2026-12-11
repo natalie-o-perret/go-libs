@@ -5,7 +5,7 @@ import (
 	"image"
 	"testing"
 
-	"github.com/natalie-o-perret/go-data/barcode"
+	"github.com/natalie-o-perret/go-libs/data/barcode"
 )
 
 func TestRoundTrip(t *testing.T) {

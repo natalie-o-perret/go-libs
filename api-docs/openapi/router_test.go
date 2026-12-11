@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/natalie-o-perret/go-api-docs/openapi"
+	"github.com/natalie-o-perret/go-libs/api-docs/openapi"
 )
 
 // ── domain types used across tests ───────────────────────────────────────────

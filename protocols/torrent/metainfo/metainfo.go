@@ -17,7 +17,7 @@ import (
 	"math"
 	"strings"
 
-	"github.com/natalie-o-perret/go-protocols/torrent/bencode"
+	"github.com/natalie-o-perret/go-libs/protocols/torrent/bencode"
 )
 
 const maxMetaInfoSize = 64 << 20

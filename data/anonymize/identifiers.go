@@ -6,7 +6,7 @@ import (
 	"io"
 	"sort"
 
-	data "github.com/natalie-o-perret/go-data"
+	data "github.com/natalie-o-perret/go-libs/data"
 )
 
 type identifierAnonymizer struct {

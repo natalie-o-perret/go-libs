@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"io"
 
-	data "github.com/natalie-o-perret/go-data"
-	"github.com/natalie-o-perret/go-data/json"
+	data "github.com/natalie-o-perret/go-libs/data"
+	"github.com/natalie-o-perret/go-libs/data/json"
 )
 
 // Render writes value as a deterministic tree or table, falling back to JSON.

@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/natalie-o-perret/go-api-docs/openapi"
+	"github.com/natalie-o-perret/go-libs/api-docs/openapi"
 	"golang.org/x/tools/go/packages"
 )
 

@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	json "github.com/natalie-o-perret/go-data/json"
+	json "github.com/natalie-o-perret/go-libs/data/json"
 )
 
 func TestMarshal(t *testing.T) {

@@ -1,7 +1,7 @@
 # go-sql
 
-[![CI](https://github.com/natalie-o-perret/go-sql/actions/workflows/ci.yml/badge.svg)](https://github.com/natalie-o-perret/go-sql/actions/workflows/ci.yml)
-[![Go Reference](https://pkg.go.dev/badge/github.com/natalie-o-perret/go-sql.svg)](https://pkg.go.dev/github.com/natalie-o-perret/go-sql)
+[![CI](https://github.com/natalie-o-perret/go-libs/actions/workflows/ci.yml/badge.svg)](https://github.com/natalie-o-perret/go-libs/actions/workflows/ci.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/natalie-o-perret/go-libs/sql.svg)](https://pkg.go.dev/github.com/natalie-o-perret/go-libs/sql)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Contributing](https://img.shields.io/badge/contributing-guide-blue)](CONTRIBUTING.md)
 A zero-reflection, generics-native SQL library for Go 1.27+.
@@ -9,7 +9,7 @@ No reflection. No struct tags. No code generation. Explicit column bindings and 
 
 Use the latest patched stable Go release.
 > [!NOTE]
-> Companion library to [go-functionalish](https://github.com/natalie-o-perret/go-functionalish).
+> Companion library to [go-functionalish](https://github.com/natalie-o-perret/go-libs/tree/main/functionalish).
 >
 > Query results are `result.Result[seq.Seq[T], error]` or `result.Result[option.Option[T], error]` —
 > first-class citizens in a railway pipeline, not bare `(T, error)` pairs with sixty `if err != nil` blocks.
@@ -25,8 +25,8 @@ Use the latest patched stable Go release.
 
 ```go
 import (
-    "github.com/natalie-o-perret/go-sql/scan"
-    "github.com/natalie-o-perret/go-sql/query"
+    "github.com/natalie-o-perret/go-libs/sql/scan"
+    "github.com/natalie-o-perret/go-libs/sql/query"
 )
 ```
 
@@ -125,7 +125,7 @@ r := query.WithTx(ctx, db, func(tx *query.Tx) result.Result[int64, error] {
 ### Railway pipeline
 
 Because every function returns a `result.Result`, you can compose them with
-`result.Bind` from [go-functionalish](https://github.com/natalie-o-perret/go-functionalish/result):
+`result.Bind` from [go-functionalish](https://github.com/natalie-o-perret/go-libs/tree/main/functionalish/result):
 
 ```go
 r := result.Bind(

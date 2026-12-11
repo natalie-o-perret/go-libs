@@ -3,7 +3,7 @@ package bitfield_test
 import (
 	"testing"
 
-	"github.com/natalie-o-perret/go-protocols/torrent/bitfield"
+	"github.com/natalie-o-perret/go-libs/protocols/torrent/bitfield"
 )
 
 func TestNew(t *testing.T) {

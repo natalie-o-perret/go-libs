@@ -6,9 +6,9 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/natalie-o-perret/go-functionalish/result"
-	gosqlquery "github.com/natalie-o-perret/go-sql/query"
-	"github.com/natalie-o-perret/go-sql/scan"
+	"github.com/natalie-o-perret/go-libs/functionalish/result"
+	gosqlquery "github.com/natalie-o-perret/go-libs/sql/query"
+	"github.com/natalie-o-perret/go-libs/sql/scan"
 	_ "modernc.org/sqlite"
 )
 
