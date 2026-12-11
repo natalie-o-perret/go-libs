@@ -41,12 +41,8 @@ From v1 on, it needs a new `/vN` module path, so the release job stops and asks 
 
 ## History
 
-These modules used to live in their own repositories, now archived:
-[go-functionalish](https://github.com/natalie-o-perret/go-functionalish),
-[go-data](https://github.com/natalie-o-perret/go-data),
-[go-sql](https://github.com/natalie-o-perret/go-sql),
-[go-api-docs](https://github.com/natalie-o-perret/go-api-docs) and
-[go-protocols](https://github.com/natalie-o-perret/go-protocols).
+These modules used to live in their own repositories:
+go-functionalish, go-data, go-sql, go-api-docs and go-protocols.
 Their full git history is kept here.
 
 ## Licence
